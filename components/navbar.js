@@ -1,10 +1,12 @@
 export function Navbar(){
 
-return `
+return`
 
 <div class="navbar">
 
-<h3>Inventory Dashboard</h3>
+Inventory Dashboard
+
+<button onclick="logout()" style="margin-left:auto">Logout</button>
 
 </div>
 
